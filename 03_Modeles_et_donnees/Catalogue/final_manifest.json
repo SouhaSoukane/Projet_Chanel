@@ -1,0 +1,14 @@
+{
+  "run_id": "6fcdbfa9afb1",
+  "model_id": "openai/clip-vit-base-patch32",
+  "training_source": "original",
+  "epochs": 9,
+  "train_images": 873,
+  "indexed_images": 1353,
+  "missing_images": 0,
+  "embedding_dim": 512,
+  "normalized": true,
+  "model_dir": "Modele_CLIP_FT_A",
+  "embeddings": "Descripteurs_visuels/clip_embeddings_final.npy",
+  "catalog": "Catalogue/df_clip_final.parquet"
+}
