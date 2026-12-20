@@ -1,0 +1,13 @@
+streamlit
+torch
+torchvision
+transformers
+sentence-transformers
+pandas
+pyarrow
+numpy
+scipy
+joblib
+Pillow
+safetensors
+scikit-learn==1.6.1

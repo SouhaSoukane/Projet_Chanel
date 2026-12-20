@@ -1,0 +1,10 @@
+{
+    "visual_model": "CLIP FT-A",
+    "text_model": "TF-IDF",
+    "alternative_text_model": "Sentence-BERT",
+    "fusion": "kernel_fusion",
+    "similarity": "cosine",
+    "alpha_tfidf": 0.6,
+    "alpha_sbert": 0.6,
+    "top_k": 10
+}
